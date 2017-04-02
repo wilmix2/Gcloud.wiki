@@ -2,9 +2,9 @@ Welcome to the VS-OS wiki!
 ==========================
 
 
-VS-OS v.1  is  an  Most Important  TOP operating  system  first  implemented  in  CHDollar P.L  and   now  modified in
+VS-OS v.1  is  an  Most Important  TOP operating  system  first  implemented  in  CHDollar P.L  and   now  
 
-JDollar  Technology.
+modified in JDollar  Technology.
 
 It is invented by wilmix jemin j  IN  JDOLLAR   at 2017 for WRIT Professionals.
 
@@ -78,8 +78,13 @@ is  the  major   most  important  Advantage.
 
 Note: VS-OS  means  WINIX OS +  Userfriendly  explorer  +  WEBDesktop+ virus/malware protection.
 
-
-
-
-
 Period  of VS-OS  project  :  [  year   2012  to   year  2017].
+
+
+
+Additional References
+======================
+
+Kindly  see  gooole  code  : http://wgalaxy.googlecode.com/
+
+for  details.
