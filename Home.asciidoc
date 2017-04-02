@@ -85,6 +85,6 @@ Period  of VS-OS  project  :  [  year   2012  to   year  2017].
 Additional References
 ======================
 
-Kindly  see  gooole  code  : http://wgalaxy.googlecode.com/
+Kindly  see  google  code  : http://wgalaxy.googlecode.com/
 
 for  details.
