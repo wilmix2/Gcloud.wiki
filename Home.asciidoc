@@ -2,96 +2,91 @@ Welcome to the VS-OS wiki!
 ==========================
 
 
-VS-OS v.1  is  an  Most Important  TOP operating  system  first  implemented  in  CHDollar P.L  and   now  
+VS-OS v.1 is an Most Important TOP operating system first implemented in CHDollar P.L and now modified in
 
-modified in JDollar  Technology.
+DOTWEB3.0 Technology.
 
-It is invented by wilmix jemin j  IN  JDOLLAR   at 2017 for WRIT Professionals.
+It is invented by wilmix jemin j IN DOTWEB3.0 at 2017 for WRIT Professionals.
 
-and  VS  stands   for  Virus shield or virus  protector.
+and VS stands for Virus shield or virus protector.
 
-VS-OS  is   the  Most  important  OS of all.
+VS-OS is the Most important OS of all.
 
-VS-OS   is  otherwise  known  as   gcloud  and  is  called  as   remotedesktop os.
+VS-OS is otherwise known as gcloud and is called as remotedesktop os.
 
-it  can  be  seen  through  laptop,  and ipad.
+it can be seen through laptop, and ipad.
 
-It  behave like  cloud  so   it  is  called  as  Gcloudv.1  or  WGALAXY.
+It behave like cloud so it is called as Gcloudv.1 or WGALAXY.
 
+It is Ranked as NO:1 OS due to 12 different kinds of Advanced desktop... and
 
-It  runs  on   32bit x86   hardware  platform  and  it  is    one  of  the  most  advanced os  of  all..
+****[it will never crash the system even if you run many process and shutdown your os...;
 
-We  use JDollar   to  construct  VS-OS OS  GUI....
+and prevent harmful virus and worms attacking your system
 
+without installing any antivirus software].
 
-Actually  VS-OS  Desktop    is  divided  in  to    two   types.....
+this kind of feature is absent in all Operating systems....
 
-they  are   VS-OS MAIN DESKTOP  and  VS-OS SLIDE  DESKTOP...
+Note: **** indicates most important feature.
 
+We also use JAVA p.l to construct utilities .
 
-What  are  ADVANTAGES of  VS-OS:
--------------------------------
+It is designed and developed mainly for companies, Industries,clients,Professionals, and JAVA / C /C++ / PHP/WRIT/SIT
 
-Why it is most Advanced in IT and  WRIT field?
+professionals.
 
-It had 3 type of PANELS (VS-OS MAIN PANEL  and  VS-OS SLIDE  PANEL and  VS-Visual PANEL)
+It runs on 32bit x86 hardware platform and it is one of the most advanced os of all..
 
+We use DOTWEB3.0 to construct VS-OS OS GUI....
 
-VS-OS  SLIDE and  MAIN PANEL
---------------------------------
-consists  of   .....
+Actually VS-OS Desktop is divided in to two types.....
 
-1) *VS-OS Desktop ,  with  Userfriendly,  with   attractive  theme.
+they are VS-OS MAIN DESKTOP and VS-OS SLIDE DESKTOP...
+What are ADVANTAGES of VS-OS:
 
-2) SLING NAVIGATION WINDOW  
+Why it is most Advanced in IT and WRIT field?
 
-3)  Double Buffer  
+It had 3 type of PANELS (VS-OS MAIN PANEL and VS-OS SLIDE PANEL and VS-Visual PANEL)
+VS-OS SLIDE and MAIN PANEL
 
-3) *JHOME Desktop (Desktop  simillar  to windows).
+consists of .....
 
-4)  *MAC Like  DESKTOP (Visual Desktop)
+    *VS-OS Desktop , with Userfriendly, with attractive theme.
 
-5) *Virtual Desktop
+    SLING NAVIGATION WINDOW
 
-6) VS-OS Explorer will act as a Desktop
+    Double Buffer
 
-7) Attractive Cursors at every Desktop 
+    *JHOME Desktop (Desktop simillar to windows).
 
-8) *Stripes  Desktop
+    *MAC Like DESKTOP (Visual Desktop)
 
-9) VS-OS console for loading the JDollar GUI
+    *Virtual Desktop
+
+    VS-OS Explorer will act as a Desktop
+
+    Attractive Cursors at every Desktop
+
+    *Stripes Desktop
+
+    VS-OS console for loading the JDollar GUI
 
 which protect from system crash and restarting of computer every time.
 
+    Protect from system crash , virus , hackers ,etc.
 
-10)   Protect  from  system   crash    ,  virus  , hackers  ,etc.
+    WILMIX  EXPLORER
 
-11)     WILMIX  EXPLORER
+    WILMIX Beautiful THEMES.
 
-12)  WILMIX Beautiful THEMES.
+13)***** IT mostly PREVENT harmful virus like bootsector or trojon horse and also eliminate any windows type Virus
 
-13)***** IT  mostly  PREVENT harmful  virus like  bootsector  or  trojon horse  and  also  eliminate any  windows  type  Virus
+is the major most important Advantage.
 
-is  the  major   most  important  Advantage.
+    WEBDESKTOP is a new feature in VS-OS.
 
-14) WEBDESKTOP  is  a  new feature  in  VS-OS.
+Note: VS-OS means WINIX OS + Userfriendly explorer + WEBDesktop+ virus/malware protection.
 
-Note: VS-OS  means  WINIX OS +  Userfriendly  explorer  +  WEBDesktop+ virus/malware protection.
-
-Period  of VS-OS  project  :  [  year   2012  to   year  2017].
-
-
-
-Additional References
-======================
-
-Kindly  see  google  code  : http://wgalaxy.googlecode.com/
-
-for  details.
-
-
+Period of VS-OS project : [ year 2012 to year 2017].
 Approved url: http://freshcode-mirror.opensourcestore.org/projects/gcloud
-============
-
-Tutorial  url : https://sites.google.com/site/jemininformationtechnologyjit/virusshieldos
-==============
